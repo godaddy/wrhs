@@ -126,4 +126,18 @@ describe('cdn:upload', () => {
         );
       }
     );
+
+  test
+    .nock(TEST_URL, function (api) {
+      return api
+        .post('/cdn?expiration=365d')
+        .basicAuth({ user: TEST_USR, pass: TEST_PWD })
+        .reply(201, resDataWithDifferentFingerprints);
+    })
+    .stdout()
+    .command(['cdn:upload', FILES_DIR, '--expiration', '365d', '--recursive'])
+    .it(`runs cdn:upload ${FILES_DIR} with recursive flag`, () => {
+      expect(getFilesAndDirSpy.calledWith(FILES_DIR, { recursive: true })).to
+        .true;
+    });
 });

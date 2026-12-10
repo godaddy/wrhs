@@ -18,7 +18,8 @@ class UploadCommand extends CdnUploadCommand {
         variant,
         version,
         use_single_fingerprint: useSingleFingerprint = false,
-        gzip
+        gzip,
+        recursive
       },
       args: { filepath, name }
     } = cmd;
@@ -28,7 +29,8 @@ class UploadCommand extends CdnUploadCommand {
       expiration,
       cdnBaseUrl,
       useSingleFingerprint,
-      gzip
+      gzip,
+      recursive
     );
 
     await this._sdk.object().create({
@@ -89,6 +91,10 @@ UploadCommand.flags = {
   use_single_fingerprint: flags.boolean({
     char: 's',
     description: 'use a single fingerprint for all the files in a package'
+  }),
+  recursive: flags.boolean({
+    char: 'r',
+    description: 'include files in subdirectories'
   })
 };
 

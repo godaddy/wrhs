@@ -24,9 +24,10 @@ class UploadCommand extends BaseCommand {
     expiration,
     cdnBaseUrl,
     useSingleFingerprint = false,
-    gzip
+    gzip,
+    recursive = false
   ) {
-    const { files, dir } = await getFilesAndDir(filepath);
+    const { files, dir } = await getFilesAndDir(filepath, { recursive });
     const { tarPath, deleteTarball } = await createTarball(dir, files, gzip);
 
     let result;
@@ -65,7 +66,8 @@ class UploadCommand extends BaseCommand {
         expiration,
         cdn_base_url: cdnBaseUrl,
         use_single_fingerprint: useSingleFingerprint,
-        gzip
+        gzip,
+        recursive
       },
       args: { filepath }
     } = cmd;
@@ -75,7 +77,8 @@ class UploadCommand extends BaseCommand {
       expiration,
       cdnBaseUrl,
       useSingleFingerprint,
-      gzip
+      gzip,
+      recursive
     );
 
     this.log(JSON.stringify(result, null, 2));
@@ -109,6 +112,10 @@ UploadCommand.flags = {
   use_single_fingerprint: flags.boolean({
     char: 's',
     description: 'use a single fingerprint for all the files in a package'
+  }),
+  recursive: flags.boolean({
+    char: 'r',
+    description: 'include files in subdirectories'
   })
 };
 
