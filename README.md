@@ -81,7 +81,7 @@ USAGE
 FLAGS
   -g, --gzip                    compress the file using gzip
   -s, --use_single_fingerprint  use a single fingerprint for all the files in a package
-  -u, --cdn_base_url=<value>    cdn base url value that overrides default one configued in the server
+  -u, --cdn_base_url=<value>    cdn base url value that overrides default one configured in the server
   -x, --expiration=<value>      object expiration in human readable format or milliseconds (e.g., 365d, 48h,
                                 1607973280797)
 
@@ -129,7 +129,7 @@ _See code: [src/commands/env/create.js](https://github.com/godaddy/wrhs/blob/v1.
 
 ## `wrhs env:get NAME`
 
-Describe an object enviroment
+Describe an object environment
 
 ```
 USAGE
@@ -139,21 +139,21 @@ FLAGS
   -e, --env=<value>  (required) object environment (e.g., production, test)
 
 DESCRIPTION
-  Describe an object enviroment
+  Describe an object environment
 ```
 
 _See code: [src/commands/env/get.js](https://github.com/godaddy/wrhs/blob/v1.5.2/src/commands/env/get.js)_
 
 ## `wrhs env:list NAME`
 
-List all object enviroments
+List all object environments
 
 ```
 USAGE
   $ wrhs env:list NAME
 
 DESCRIPTION
-  List all object enviroments
+  List all object environments
 ```
 
 _See code: [src/commands/env/list.js](https://github.com/godaddy/wrhs/blob/v1.5.2/src/commands/env/list.js)_
@@ -387,7 +387,7 @@ FLAGS
   -e, --env=<value>             object environment (e.g., production, test)
   -g, --gzip                    compress the file using gzip
   -s, --use_single_fingerprint  use a single fingerprint for all the files in a package
-  -u, --cdn_base_url=<value>    cdn base url value that overrides default one configued in the server
+  -u, --cdn_base_url=<value>    cdn base url value that overrides default one configured in the server
   -v, --version=<value>         (required) object version (e.g., v1.2.1)
   -x, --expiration=<value>      object expiration in human readable format or milliseconds (e.g., 365d, 48h,
                                 1607973280797)

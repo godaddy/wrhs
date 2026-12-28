@@ -20,7 +20,7 @@ class CreateCommand extends BaseCommand {
       url
     });
 
-    this.log('Object env created sucessfully');
+    this.log('Object hook created successfully');
   }
 }
 

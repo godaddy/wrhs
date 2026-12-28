@@ -23,7 +23,7 @@ class SetHead extends BaseCommand {
       });
 
       this.log(
-        `Head set succesfully to version ${version} in ${env} for ${name}`
+        `Head set successfully to version ${version} in ${env} for ${name}`
       );
     } else if (fromEnv) {
       await this._sdk.object().setHead({
@@ -33,7 +33,7 @@ class SetHead extends BaseCommand {
       });
 
       this.log(
-        `Head set succesfully from env ${fromEnv} in ${env} for ${name}`
+        `Head set successfully from env ${fromEnv} in ${env} for ${name}`
       );
     } else {
       this.log('Flag -e or -f is required');

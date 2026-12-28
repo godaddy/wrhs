@@ -26,7 +26,7 @@ class GetCommand extends BaseCommand {
 
 GetCommand.args = [{ name: 'name', required: true }];
 
-GetCommand.description = 'Describe an object enviroment';
+GetCommand.description = 'Describe an object environment';
 
 GetCommand.flags = {
   env: flags.string({

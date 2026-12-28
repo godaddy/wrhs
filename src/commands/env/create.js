@@ -20,7 +20,7 @@ class CreateCommand extends BaseCommand {
       env
     });
 
-    this.log('Object env created sucessfully');
+    this.log('Object env created successfully');
   }
 }
 

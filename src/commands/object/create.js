@@ -56,7 +56,7 @@ class CreateCommand extends BaseCommand {
       data
     });
 
-    this.log('Object created sucessfully');
+    this.log('Object created successfully');
   }
 }
 

@@ -35,7 +35,7 @@ describe('object:set-head', function () {
     ])
     .it('runs object:set-head test-object', function (ctx) {
       expect(ctx.stdout).to.contain(
-        'Head set succesfully to version 2.0.0 in development for test-object'
+        'Head set successfully to version 2.0.0 in development for test-object'
       );
     });
 
@@ -59,7 +59,7 @@ describe('object:set-head', function () {
     ])
     .it('promotes head from another env using --fromEnv', function (ctx) {
       expect(ctx.stdout).to.contain(
-        'Head set succesfully from env development in production for test-object'
+        'Head set successfully from env development in production for test-object'
       );
     });
 
