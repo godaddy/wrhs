@@ -13,7 +13,7 @@ class UploadCommand extends BaseCommand {
    * @protected
    * @param {string} filepath Path to the file or folder
    * @param {string|number} expiration Files expiration in ms or human readable format
-   * @param {string} cdnBaseUrl CDN Base Url that overrides default one configued at server level
+   * @param {string} cdnBaseUrl CDN Base Url that overrides default one configured at server level
    * @param {boolean} useSingleFingerprint Use a single fingerprint for all the files in a package
    * @param {boolean} gzip Compress the file using gzip
    * @returns {Promise<Object>} Promise representing upload response data
@@ -100,7 +100,7 @@ UploadCommand.flags = {
   cdn_base_url: flags.string({
     char: 'u',
     description:
-      'cdn base url value that overrides default one configued in the server'
+      'cdn base url value that overrides default one configured in the server'
   }),
   gzip: flags.boolean({
     char: 'g',

@@ -32,6 +32,6 @@ describe('hook:create', function () {
       'https://hooks.example.com'
     ])
     .it('runs hook:create test-object', function (ctx) {
-      expect(ctx.stdout).to.contain('Object env created sucessfully');
+      expect(ctx.stdout).to.contain('Object hook created successfully');
     });
 });

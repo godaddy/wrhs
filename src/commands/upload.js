@@ -80,7 +80,7 @@ UploadCommand.flags = {
   cdn_base_url: flags.string({
     char: 'u',
     description:
-      'cdn base url value that overrides default one configued in the server'
+      'cdn base url value that overrides default one configured in the server'
   }),
   gzip: flags.boolean({
     char: 'g',

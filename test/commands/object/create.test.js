@@ -37,7 +37,7 @@ describe('object:create', function () {
       'data can be just a string'
     ])
     .it('runs object:create test-object', function (ctx) {
-      expect(ctx.stdout).to.contain('Object created sucessfully');
+      expect(ctx.stdout).to.contain('Object created successfully');
     });
 
   describe('stdin input', function () {
@@ -68,7 +68,7 @@ describe('object:create', function () {
       .stdout()
       .command(['object:create', 'test-object', '--version', '1.0.0'])
       .it('reads data from stdin when --data flag is omitted', function (ctx) {
-        expect(ctx.stdout).to.contain('Object created sucessfully');
+        expect(ctx.stdout).to.contain('Object created successfully');
       });
   });
 });

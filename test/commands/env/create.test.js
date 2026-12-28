@@ -25,6 +25,6 @@ describe('env:create', function () {
     .stdout()
     .command(['env:create', 'test-object', '--env', 'production'])
     .it('runs env:create test-object', function (ctx) {
-      expect(ctx.stdout).to.contain('Object env created sucessfully');
+      expect(ctx.stdout).to.contain('Object env created successfully');
     });
 });
